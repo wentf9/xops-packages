@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 11 Dec 2026 05:23:20 +0000
+Description: XOps CLI Official APT Repository
+Label: XOps
+Origin: XOps
+Suite: stable
+MD5Sum:
+ 176064f4cfeab41fa9d5f976f68ca88d              592 main/binary-amd64/Packages
+ 899293a394443b322832dd6fb9d3b2cd              414 main/binary-amd64/Packages.gz
+ 1ad82374c09433927afffa4ddd7b002e              592 main/binary-arm64/Packages
+ 09a8a211c8312e7772d3d66ce7f7d8a4              416 main/binary-arm64/Packages.gz
+SHA1:
+ 0a6faf028cb9f7b2f8ac3823876aac4aa14fed1a              592 main/binary-amd64/Packages
+ f7642ac658d6306b8d1ece32ed3aa97cae78eb56              414 main/binary-amd64/Packages.gz
+ c97a34593afc1c359543d7a3e70b58863a4cfc01              592 main/binary-arm64/Packages
+ ced7c0fcd97342df6ba08e23c6e1b4c100fc1a29              416 main/binary-arm64/Packages.gz
+SHA256:
+ 688d9e843c7754a16143836e38a4e4cb5b847389bab312d011b9015f29136dd6              592 main/binary-amd64/Packages
+ be13c7ca453d6a0d31968f992bd15da4921eece846e97ab893e99c1c80f00a69              414 main/binary-amd64/Packages.gz
+ d4c71659ca58492bf321d1c308e8cec487c67e86a98679f1d5c0c5e88bdab762              592 main/binary-arm64/Packages
+ 95e77ff04438c8f280181690947ce354070f4f3e96ec84dd83d6e6f3aa4bd2c6              416 main/binary-arm64/Packages.gz
+SHA512:
+ 05b0c4b91b1135d0d1c4bba12fe5e0161fc821d5f39377b8be475616963f2e26e3962e8f45a1bd8fa3dcaee6caaa600bbf1e7219a7b7b3ee71b9b4e0148a50d0              592 main/binary-amd64/Packages
+ 57c021d7a17aa765cd2668cce81a60e79844822504e3e2543dab47a2eb17af9426a3f34721bb792188b4df2a8fe830c41631003b31aa540b6d606185c39f026b              414 main/binary-amd64/Packages.gz
+ 740deb5013d0c414d02c977c6a3c7bbbcc00b4cdd12547adb4fd79c022df4e5a39963bb4cb218e58b6b54d3a5caa8f40fa45bd7d7469a701c1610919b2607bcd              592 main/binary-arm64/Packages
+ 99ff823038561db2f7e72a2686fb169e2c07a207a145bbb8bf958c011470de70900385fbf5e6a66527bd973de82daf2aba593dde25b907795ae9617e9d8ab77c              416 main/binary-arm64/Packages.gz

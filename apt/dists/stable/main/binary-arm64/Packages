@@ -1,0 +1,16 @@
+Package: xops
+Version: 0.17.0
+Architecture: arm64
+Maintainer: wuyue <wentf9@gmail.com>
+Installed-Size: 32321
+Filename: pool/main/x/xops/xops_0.17.0_arm64.deb
+Size: 11809656
+MD5sum: 172c5ddf5e5cd56287a035c739241916
+SHA1: 7fd4835e16a311e2f835079138c009e75f17130f
+SHA256: a12afe7cd764a0013af69a34a5139c33bc0df4dd418713a7ac7d4ea458b3f120
+Section: utils
+Priority: optional
+Homepage: https://github.com/wentf9/xops-cli
+Description: Single-binary SSH/SFTP operations and guardrailed AI automation CLI
+ Provides the xops command-line tool for SSH/SFTP host operations and guardrailed AI automation.
+
